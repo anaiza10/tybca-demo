@@ -1,1 +1,2 @@
 Hello , I am Anaiza,TYBCA student
+ I am learning Git and GitHub on Oracle VM
